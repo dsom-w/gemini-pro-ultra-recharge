@@ -24,7 +24,7 @@ SITE_URL = "https://dsom-w.github.io/gemini-pro-ultra-recharge/"
 REPO_URL = "https://github.com/dsom-w/gemini-pro-ultra-recharge"
 # 访问统计（自建 Umami）与导流来源名：每个站用自己的 utm_source，OKAI66 那边才能按站区分。
 # UMAMI_ID 为空时不输出统计脚本；在 Umami 里建好站点后再填。
-UMAMI_ID = ""
+UMAMI_ID = "0c8463de-afeb-4fac-acdc-19231c996003"
 UTM_SOURCE = "dsom-gemini-recharge"
 OG_IMAGE = SITE_URL + "images/og.png"
 PUBLISHED = "2026-12-01"

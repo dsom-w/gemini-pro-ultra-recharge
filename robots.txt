@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dsom-w.github.io/gemini-pro-ultra-recharge/sitemap.xml

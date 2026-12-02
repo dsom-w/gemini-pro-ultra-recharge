@@ -1,0 +1,19 @@
+# Gemini 充值入口
+
+> Gemini 会员国内怎么开通？没有海外信用卡时，Google AI Pro、Ultra 5x、Ultra 20x 可以用支付宝或微信直充到自己的 Google 账号。本页对比自己绑卡、Google Play 礼品卡和代充三种方式，讲清开通前要先查的账号地区、办理步骤、各档价格和售后规则。
+
+## 页面
+
+- [Gemini 会员国内怎么开通？Google AI Pro / Ultra 支付宝微信充值教程 2026](https://dsom-w.github.io/gemini-pro-ultra-recharge/): Gemini 会员国内怎么开通？没有海外信用卡时，Google AI Pro、Ultra 5x、Ultra 20x 可以用支付宝或微信直充到自己的 Google 账号。本页对比自己绑卡、Google Play 礼品卡和代充三种方式，讲清开通前要先查的账号地区、办理步骤、各档价格和售后规则。
+- [Gemini Pro 和 Ultra 区别：Google AI Pro、Ultra 5x、Ultra 20x 怎么选](https://dsom-w.github.io/gemini-pro-ultra-recharge/pro-ultra-5x-20x/): Gemini Pro 和 Ultra 区别在哪？本页对照 Google 官方方案页，梳理 Google AI Pro、Ultra 5x、Ultra 20x 在模型、用量倍数、Antigravity 速率、Flow 积分、云存储与附带服务上的差别，给出选档建议。
+- [Gemini 会员多少钱？Google AI Pro / Ultra 官方价与人民币价格 2026](https://dsom-w.github.io/gemini-pro-ultra-recharge/price/): Gemini 会员多少钱一个月？本页对照 Google AI Pro、Ultra 5x、Ultra 20x 的官方美元月费与 2026 年 12 月 2 日 OKAI66 人民币办理价，拆解三种付费方式的实际成本、礼品卡限制与低价渠道辨别要点。
+- [Gemini 地区不可用？开通会员前先查 Google 账号关联的国家/地区](https://dsom-w.github.io/gemini-pro-ultra-recharge/region-check/): Gemini 地区不可用或开了会员用不了，多数是因为 Google 账号关联的国家/地区不在支持列表内。本页教你如何查账号关联地区、看懂大陆和港澳台账号差异、了解 Antigravity 的额外限制及开通前核对清单。
+- [Gemini 订阅付款失败怎么办？外币卡被拒、礼品卡付不了的处理办法](https://dsom-w.github.io/gemini-pro-ultra-recharge/payment-failed/): Gemini 付款失败怎么办？自己绑外币卡开通 Google AI Pro / Ultra 被拒、出现错误码、Google Play 礼品卡余额付不了订阅时，先停手别连续重试，按卡片、账号地区、风控三类排查，并附不用外币卡的开通方案。
+- [Gemini 会员开通后没生效？怎么确认是 Pro / Ultra、看不到新模型怎么办](https://dsom-w.github.io/gemini-pro-ultra-recharge/not-active/): Gemini 会员没生效怎么办？本页说明在哪里确认账号当前是 Google AI Pro 还是 Ultra、浏览器同时登录多个 Google 账号怎么排查、看不到 Gemini 4 Neon 等新模型的常见原因，以及联系办理方前要准备哪些截图。
+- [Gemini 会员能几个人用？Google AI Pro / Ultra 家庭共享规则与限制](https://dsom-w.github.io/gemini-pro-ultra-recharge/family-sharing/): Gemini 家庭共享最多能几个人用？Google AI Pro、Ultra 5x 和 Ultra 20x 均支持管理员开通后最多再邀请 5 位家人。本页对照 Google 官方规则，讲清建组条件、共享与不共享权益、同地区要求和 12 个月换组限制。
+- [Gemini 会员怎么续费？到期、取消自动续订与 Pro 升 Ultra](https://dsom-w.github.io/gemini-pro-ultra-recharge/renew-upgrade/): Gemini 会员续费怎么操作、到期会自动扣费吗？本页按自己官网订阅和客服人工代办两种情况，说明取消自动续订的步骤、到期后云盘数据影响，以及 Pro 升 Ultra 和 Ultra 5x 升 20x 的注意事项。
+
+## 来源
+
+- 仓库：https://github.com/dsom-w/gemini-pro-ultra-recharge
+- 内容许可：CC BY-NC-SA 4.0
